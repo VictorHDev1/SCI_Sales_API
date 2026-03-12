@@ -1,0 +1,17 @@
+C:\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Infrastructure\bin\Debug\net8.0\Application.dll
+C:\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Infrastructure\bin\Debug\net8.0\Application.pdb
+C:\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

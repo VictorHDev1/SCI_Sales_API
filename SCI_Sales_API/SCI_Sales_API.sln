@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SCI_Sales_API", "SCI_Sales_API.csproj", "{5DB8AF39-A924-48DD-8715-4D44C3169CE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SCI_Sales_Application", "..\Application\SCI_Sales_Application.csproj", "{AE34F499-7A75-4E32-8D61-C7A1147CE9CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SCI_Sales_Domain", "..\Domain\SCI_Sales_Domain.csproj", "{F2D495A4-6709-40E7-B0B2-E16A3FA516DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SCI_Sales_Infrastructure", "..\Infrastructure\SCI_Sales_Infrastructure.csproj", "{A304C7C8-5311-4EA4-8BEB-DD157CE512CE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		D:\VictorLA\CV\PRB_Tecnica\Create_DB_SP.sql = D:\VictorLA\CV\PRB_Tecnica\Create_DB_SP.sql
+		D:\VictorLA\CV\PRB_Tecnica\Triggers_Script.sql = D:\VictorLA\CV\PRB_Tecnica\Triggers_Script.sql
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DB8AF39-A924-48DD-8715-4D44C3169CE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB8AF39-A924-48DD-8715-4D44C3169CE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DB8AF39-A924-48DD-8715-4D44C3169CE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DB8AF39-A924-48DD-8715-4D44C3169CE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE34F499-7A75-4E32-8D61-C7A1147CE9CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE34F499-7A75-4E32-8D61-C7A1147CE9CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE34F499-7A75-4E32-8D61-C7A1147CE9CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE34F499-7A75-4E32-8D61-C7A1147CE9CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2D495A4-6709-40E7-B0B2-E16A3FA516DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2D495A4-6709-40E7-B0B2-E16A3FA516DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2D495A4-6709-40E7-B0B2-E16A3FA516DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2D495A4-6709-40E7-B0B2-E16A3FA516DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A304C7C8-5311-4EA4-8BEB-DD157CE512CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A304C7C8-5311-4EA4-8BEB-DD157CE512CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A304C7C8-5311-4EA4-8BEB-DD157CE512CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A304C7C8-5311-4EA4-8BEB-DD157CE512CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87480E2F-CFB5-47E6-B84E-39C6ABED50F9}
+	EndGlobalSection
+EndGlobal
