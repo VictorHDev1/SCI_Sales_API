@@ -17,7 +17,7 @@ namespace SCI_Sales_Application.Services
         {
             _repository = repository;
         }
-
+     
         public async Task<int> CreateAsync(CreateProductRequest request)
         {
             if (string.IsNullOrWhiteSpace(request.Name))

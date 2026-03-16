@@ -14,7 +14,7 @@ namespace SCI_Sales_API.Controllers
         {
             _service = service;
         }
-
+   
         [HttpPost]
         public async Task<IActionResult> Create(CreateProductRequest request)
         {
